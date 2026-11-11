@@ -10,7 +10,7 @@ int main()
     {
         flag = 1;
     }
-    for (i = 2; i <= n; ++i)
+    for (i = 2; i < n; ++i)
         {
             if (n % i == 0)
                 {
