@@ -7,7 +7,18 @@
 
 int main()
 {
-    double L = 160, r = 30, w = 60, t = 20;        /* dimensions in mm */
+    double L, r, w, t;        /* dimensions in mm */
+    /* According to the problem statement -- L = 160, r = 30, w = 60, t = 20 */
+
+    printf("Enter the side of triangle: ");
+    scanf("%lf", &L);
+    printf("Enter radius of semicircle: ");
+    scanf("%lf", &r);
+    printf("Enter width of the retangle along hypotenuse: ");
+    scanf("%lf", &w);
+    printf("Enter height of the rectangle perpendicular to hypotenuse: ");
+    scanf("%lf", &t);
+
     double s = sqrt(2.0);
     double d = 4 * r / (3 * PI);                   /* semicircle centroid from its diameter */
     double sg[3] = {1, -1, -1};                    /* Triangle, rectangle, semicircle; +1 = solid part, -1 = hole */
